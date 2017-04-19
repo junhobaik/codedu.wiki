@@ -17,9 +17,19 @@
 
 ### 170419 수
 
+---
 
+### 170420 목
 
+---
 
+### 170421 금
+
+---
+
+## Week 2
+
+### 170424 월
 
 ---
 [1]:https://docs.google.com/presentation/d/1qk_wO3yx6cSFEFea03sb468y3EAK5KQNlZxsczvgTiI/edit#slide=id.g2077e5b22c_0_77
