@@ -49,8 +49,8 @@
 ---
 
 ### Pull requests
-- [[PR 리뷰 방식]]
-- [[PR commit 이름 명명 규칙]]
+- //PR 리뷰 방식
+- //PR commit 이름 명명 규칙
 
 ---
 
