@@ -1,4 +1,4 @@
-# `<Code>du` Team
+# `<Code>du` [Team][2]
 
 ### Common Rule
 - 자신의 진행상황(Todo, Doing, Done)을 현황판에 항시 반영합니다.
@@ -69,3 +69,4 @@
   - 코드 끝에는 빈줄을 추가합니다
 
 [1]:https://github.com/junhobaik/codedu/wiki/Daily-Scrum
+[2]:https://github.com/junhobaik/codedu/graphs/contributors
