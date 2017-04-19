@@ -42,11 +42,11 @@
 - Matser 는 배포 릴리즈 버전마다 갱신됩니다.
 - master 하위 dev 브랜치를 개발 브랜치로 둡니다.
 - dev 브랜치 아래 자신의 이니셜을 이용 브랜치 생성하여 작업합니다.
-  - ex) BJH_HeaderButtonFunction
+  - ex) `BJH_HeaderButtonFunction`
   - 필요시 자신의 이니셜 브랜치를 두고 그 하위에서 작업, 
     다시 자신의 이니셜 브랜치로 merge, 
     그 이니셜 브랜치를 dev로 merge하는 과정도 가능합니다.
-  - ex) BHJ > BJH_HeaderButton , BJH_ContentView
+  - ex) `BHJ` > `BJH_HeaderButton` , `BJH_ContentView`
 
 ---
 
@@ -62,8 +62,8 @@
   - class : 구역-요소-설명 `header-input-name`
   - id : id작성시 구분은 _ 를 사용합니다.
 - JavaScript
-  - 변수명 : isActive, strName, numCount 와 같이 타입을 알 수 있도록 작성
-  - 함수명 : addUser, editName 와 같이 동작을 알 수 있도록 작성
+  - 변수명 : `isActive`, `strName`, `numCount` 와 같이 타입을 알 수 있도록 작성
+  - 함수명 : `addUser`, `editName` 와 같이 동작을 알 수 있도록 작성
   - 괄호 : { } 생략 없이 항상 사용을 권장
   - 함수 사이사이 또는 문맥에 따라 빈줄을 적절히 사용하여줍니다.
   - 코드 끝에는 빈줄을 추가합니다
