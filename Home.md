@@ -1,4 +1,4 @@
-# <Code>du Team
+# \<Code\>du Team
 
 ### Common Rule
 - 자신의 진행상황(Todo, Doing, Done)을 현황판에 항시 반영합니다.
