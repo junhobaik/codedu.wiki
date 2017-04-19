@@ -1,4 +1,4 @@
-# `<Code>du` [Team][2]
+# `<Code>du` Team
 
 ### Common Rule
 - 자신의 진행상황(Todo, Doing, Done)을 현황판에 항시 반영합니다.
@@ -51,8 +51,10 @@
 ---
 
 ### Pull requests
+
 - //PR 리뷰 방식
-- //PR commit 이름 명명 규칙
+- commit namming, 기본 설정된 문장 사용
+`Merge pull request #72 from junhobaik/BJH-login`
 
 ---
 
@@ -69,4 +71,3 @@
   - 코드 끝에는 빈줄을 추가합니다
 
 [1]:https://github.com/junhobaik/codedu/wiki/Daily-Scrum
-[2]:https://github.com/junhobaik/codedu/graphs/contributors
