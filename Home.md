@@ -20,8 +20,7 @@
 **//이슈 제목 예시**
 - //이슈 제목 규칙
 - //이슈 본문 규칙
-- issue close comment 규칙
-  - 해당 issue 해결에 대한 간단한 설명과 해당 commit id를 넣어 작성.
+- issue close시 issue 해결에 대한 간단한 설명과 해당 commit id를 넣어 comment 작성
 
 ---
 
