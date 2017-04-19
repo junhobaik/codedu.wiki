@@ -53,7 +53,7 @@
 ### Pull requests
 
 - //PR 리뷰 방식
-- commit namming, 기본 설정된 문장 사용
+- commit namming, 기본 설정된 문장 사용  
 `Merge pull request #72 from junhobaik/BJH-login`
 
 ---
