@@ -29,6 +29,12 @@
 ---
 
 ### 170420 목
+**팀 활동**
+```
+오늘한일: 회의를 통한 데이터베이스 모델링
+내일할일: 헤더영역의 마크업 작업
+```
+- [DB design][3]
 
 ---
 
@@ -44,3 +50,4 @@
 ---
 [1]:https://docs.google.com/presentation/d/1qk_wO3yx6cSFEFea03sb468y3EAK5KQNlZxsczvgTiI/edit#slide=id.g2077e5b22c_0_77
 [2]:https://docs.google.com/spreadsheets/d/1ekwGtxYJ143R9g2aYjP35UEnQhksOuDTefR1eeamFB4/edit#gid=0
+[3]:https://docs.google.com/presentation/d/175SlY19dUOOPXD_RpVGrfm6iMOJL90yPYwLulHFKgyA/edit?usp=sharing
