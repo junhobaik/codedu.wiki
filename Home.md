@@ -74,7 +74,7 @@
 
 ---
 
-### Stack
+### Tech Stack
 
 - FrontEnd
   - HTML5 / CSS3
