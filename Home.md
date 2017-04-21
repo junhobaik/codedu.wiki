@@ -71,3 +71,17 @@
   - 코드 끝에는 빈줄을 추가합니다
 
 [1]:https://github.com/junhobaik/codedu/wiki/Daily-Scrum
+
+---
+
+### Stack
+
+- FrontEnd
+  - JavaScript
+  - HTML5 / CSS3
+  - React
+
+- BackEnd
+  - Node.js
+  - moongoDB
+  - MySQL
