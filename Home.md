@@ -77,11 +77,20 @@
 ### Stack
 
 - FrontEnd
-  - JavaScript
   - HTML5 / CSS3
-  - React
+  - JavaScript
+  - React (create-react-app)
 
 - BackEnd
-  - Node.js
-  - moongoDB
+  - Node.js (express)
+  - MongoDB
   - MySQL
+
+- DevOps
+  - webpack
+  - 배포(미정)
+
+- Utilities
+  - Github
+  - Google Docs
+  - Slack
