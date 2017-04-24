@@ -51,7 +51,11 @@
 ## Week 2
 
 ### 170424 월
-
+**팀 활동**
+```
+오늘한일:
+다음할일:
+```
 ---
 [1]:https://docs.google.com/presentation/d/1qk_wO3yx6cSFEFea03sb468y3EAK5KQNlZxsczvgTiI/edit#slide=id.g2077e5b22c_0_77
 [2]:https://docs.google.com/spreadsheets/d/1ekwGtxYJ143R9g2aYjP35UEnQhksOuDTefR1eeamFB4/edit#gid=0
