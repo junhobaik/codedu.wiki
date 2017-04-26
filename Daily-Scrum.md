@@ -71,9 +71,12 @@
 ---
 
 ### 170426 수
+**팀 활동**
+- 각자 한 일 dev branch로 merge하기
+
 ### 백준호
 - 오늘 한 일
-  - 
+  - Header, IndexPage, QuizPage 레이아웃 디자인 수정
 ---
 [1]:https://docs.google.com/presentation/d/1qk_wO3yx6cSFEFea03sb468y3EAK5KQNlZxsczvgTiI/edit#slide=id.g2077e5b22c_0_77
 [2]:https://docs.google.com/spreadsheets/d/1ekwGtxYJ143R9g2aYjP35UEnQhksOuDTefR1eeamFB4/edit#gid=0
