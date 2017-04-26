@@ -58,9 +58,19 @@
         또 기존에 헤더부분을 HTML/CSS로 구현했던 것을 react로 옮기고 디자인 수정을 하였고, 푸터 부분을 임시 구현해두었다.
 다음할일: 페이지가 보여질 레이아웃 디자인 구현을 각자 맡아 구현 할 예정. 이슈 생성 후 역활 분배했고 작업 할 예정이다.
 ```
+### 170425 화
+
+#### 백준호
+- 오늘 한 일
+  - Header, IndexPage, QuizPage 레이아웃 디자인
+#### 엄호경
+
+#### 권홍
 
 ### 170426 수
-
+### 백준호
+- 오늘 한 일
+  - 
 ---
 [1]:https://docs.google.com/presentation/d/1qk_wO3yx6cSFEFea03sb468y3EAK5KQNlZxsczvgTiI/edit#slide=id.g2077e5b22c_0_77
 [2]:https://docs.google.com/spreadsheets/d/1ekwGtxYJ143R9g2aYjP35UEnQhksOuDTefR1eeamFB4/edit#gid=0
