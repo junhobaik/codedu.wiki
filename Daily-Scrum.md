@@ -74,7 +74,7 @@
 **팀 활동**
 - 각자 한 일 dev branch로 merge하기
 
-### 백준호
+#### 백준호
 - 오늘 한 일
   - Header, IndexPage, QuizPage 레이아웃 디자인 수정
 ---
