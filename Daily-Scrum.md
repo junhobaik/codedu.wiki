@@ -92,6 +92,12 @@
 
 ---
 
+### 170428 금
+
+**팀 활동**
+- 오늘 한 일 : passport 회원가입 기능, 로그인 기능 기본적인 구현, 데모 발표
+- 다음 할 일 : 회원가입, 로그인 부분 보완-완성 / 나머지 2주차 이슈 해결
+
 ---
 [1]:https://docs.google.com/presentation/d/1qk_wO3yx6cSFEFea03sb468y3EAK5KQNlZxsczvgTiI/edit#slide=id.g2077e5b22c_0_77
 [2]:https://docs.google.com/spreadsheets/d/1ekwGtxYJ143R9g2aYjP35UEnQhksOuDTefR1eeamFB4/edit#gid=0
