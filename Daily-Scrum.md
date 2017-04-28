@@ -98,6 +98,13 @@
 - 오늘 한 일 : passport 회원가입 기능, 로그인 기능 기본적인 구현, 데모 발표
 - 다음 할 일 : 회원가입, 로그인 부분 보완-완성 / 나머지 2주차 이슈 해결
 
+#### 2주차 종합 회의
+- 데일리 스크럼 내용이 너무 적다, 조금 더 한 일들과 대화한 내용들을 세세하게 기록해보자
+- 아직 기능을 구현하는 단계에 본격적으로 들어서지 않아 아직 구현하는 단계에서 문제점들을 발견하지 못한 것 같다  
+  구현하다보면 문제들에 부딪치고 그에 따라 해결방법들을 고민해보면 될 것 같다
+- 백로그에 의존해 이슈를 등록하다보니 백로그 외의 (예:마크업 작업...) 작업들이 이슈화 되지 못해 목표 설정에 오류가 있었던 것 같다  
+  그 부분에 있어서 이슈 관리가 필요할 것 같다
+
 ---
 [1]:https://docs.google.com/presentation/d/1qk_wO3yx6cSFEFea03sb468y3EAK5KQNlZxsczvgTiI/edit#slide=id.g2077e5b22c_0_77
 [2]:https://docs.google.com/spreadsheets/d/1ekwGtxYJ143R9g2aYjP35UEnQhksOuDTefR1eeamFB4/edit#gid=0
