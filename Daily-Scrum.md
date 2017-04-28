@@ -100,7 +100,7 @@
 오늘한일: 회의를 통한 데이터베이스 모델링
 내일할일: 헤더영역의 마크업 작업
 ```
-- [DB design][3]
+- <a href='https://docs.google.com/presentation/d/175SlY19dUOOPXD_RpVGrfm6iMOJL90yPYwLulHFKgyA/edit?usp=sharing'>DB design</a>
 
 
 
@@ -117,7 +117,7 @@
 백로그 작성에 시간을 많이 쏟았고, 
 문제 유형과 풀이 방식에 대한 회의의 필요성을 느끼고 다음에 새로 기획을 해보기로 했다.
 ```
-- [Backlog][2]
+- <a href='https://docs.google.com/spreadsheets/d/1ekwGtxYJ143R9g2aYjP35UEnQhksOuDTefR1eeamFB4/edit?usp=sharing'>Backlog</a>
 
 
 
