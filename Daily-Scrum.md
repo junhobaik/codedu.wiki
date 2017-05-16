@@ -1,3 +1,39 @@
+## Week 5
+
+### 170515 월
+
+** 팀 활동 **
+- 오늘 한 일 : 퀴즈완료페이지 구현, sessionStorage 적용안된 페이지 수정, 유저 progress db 저장/관리 이슈에 대한 토론
+- 다음 할 일 : week5,6 이슈 생성
+
+#### user progress
+
+두 가지 목적에 의해 user 테이블에 progress 컬럼(JSON)을 추가함.
+
+1. 퀴즈를 통과했을 때 완료여부 업데이트 필요
+2. MainPage의 각 퀴즈 버튼에 통과 여부를 표시
+
+
+```
+{
+	"items": [
+		{
+			"part_title": "first”,
+			"quiz_title": [ "variable", "function" ],
+			"is_test_done": 1
+		} ,
+		{
+			"part_title": "second”,
+			"quiz_title": [ "scope" ],
+			"is_test_done": 0
+		} 
+	]
+}
+```
+(어느 퀴즈도 통과하지 않은 경우 items는 비어있는 상태이다.)
+
+---
+
 ## Week 4
 
 ### 170512 금
