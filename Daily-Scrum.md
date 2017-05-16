@@ -4,7 +4,7 @@
 
 **팀 활동**
 - 오늘 한 일 : 퀴즈완료페이지 구현, sessionStorage 적용안된 페이지 수정, 유저 progress db 저장/관리 이슈에 대한 토론
-- 다음 할 일 : week5,6 이슈 생성
+- 다음 할 일 : week5,6 이슈 생성, 퀴즈 문제 만들기
 
 #### user progress
 
