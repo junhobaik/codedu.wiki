@@ -1,3 +1,19 @@
+## Week 6
+
+### 170526 금
+
+#### user last_quiz_date
+
+다음 목적을 위해 user 테이블에 last_quiz_date 컬럼(DATETIME())을 추가함.
+
+1. 로그인 시간이 마지막 로그인한 주(week)와 다를 때 days_of_week 를 'NNNNNNN'로 초기화
+
+```
+ALTER TABLE `codedu`.`user` 
+ADD COLUMN `last_quiz_date` DATE NULL AFTER `progress`;
+```
+
+---
 ## Week 5
 
 ### 170515 월
